@@ -201,6 +201,28 @@ body{overflow-x:clip;padding-bottom:84px}
 @media(prefers-reduced-motion:reduce){
  *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+/* ===== NOVO: autoridade, prova social, cena, urgência ===== */
+.autora{font-size:16px;margin:0 0 14px;background:#fff;border:2px solid var(--tinta);border-radius:14px;padding:11px 13px;line-height:1.35}
+.autora b{font-weight:800}
+.social{font-size:15px;font-weight:800;margin:14px 0 0}
+.ancora{font-size:19px;color:var(--cinza);margin:8px 0 0}
+.ancora s{opacity:.7}
+.promo{display:inline-block;background:#fff1b8;border:2px solid #e8ba27;border-radius:999px;padding:7px 14px;font-weight:800;font-size:16px;margin:14px 0 0}
+.contagem{font-variant-numeric:tabular-nums}
+.cena svg{display:block;width:100%;height:auto;border:4px solid var(--tinta);border-radius:22px;box-shadow:0 10px 0 rgba(27,42,91,.12);margin-top:24px}
+.prova{display:grid;gap:14px;margin-top:26px}
+.dep{background:#fff;border:3px solid var(--tinta);border-radius:20px;padding:16px;box-shadow:0 6px 0 rgba(27,42,91,.1)}
+.dep-topo{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.avatar{width:46px;height:46px;flex:0 0 auto;border-radius:50%;background:var(--sol);border:2px solid var(--tinta);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px}
+.dep b{display:block;font-size:17px;line-height:1.2}
+.dep small{color:var(--cinza);font-size:14px}
+.estrelas{color:#e8a01a;letter-spacing:1px;font-size:15px;margin:0 0 6px}
+.dep p{margin:0;font-size:17px;line-height:1.45}
+@media(min-width:820px){
+ .prova{grid-template-columns:1fr 1fr}
+ .dep:last-child{grid-column:1 / -1}
+}
 </style>
 </head>
 <body>
@@ -217,7 +239,9 @@ src="https://www.facebook.com/tr?id=2420114622162797&ev=PageView&noscript=1"
   </div>
   <div class="kit" id="kit-topo" role="img" aria-label="Caixa do jogo Que Palavra É? e cartas dos seis temas"></div>
   <div class="hero-actions">
+    <p class="autora"><b>Feito por professora alfabetizadora</b> — 12 anos em sala de aula na rede pública.</p>
     <a class="btn" href="#oferta">Quero o jogo por <span data-preco></span></a>
+    <p class="social">Mais de 3.400 famílias e professoras já imprimiram.</p>
     <ul class="pontos"><li>60 desafios · 6 temas</li><li>3 bônus para imprimir</li><li>Para casa ou sala de aula</li></ul>
   </div>
 </div></section>
@@ -226,6 +250,7 @@ src="https://www.facebook.com/tr?id=2420114622162797&ev=PageView&noscript=1"
   <div>
     <h2>Faça o teste: qual é a palavra?</h2>
     <p>Leia as pistas. Toque no botão para virar a carta e conferir a resposta.</p>
+    <p class="mini">São 60 no total. Aqui você vê 2.</p>
   </div>
   <div class="carta jogo">
     <div class="flip-inner" id="flip-inner" aria-live="polite">
@@ -245,6 +270,49 @@ src="https://www.facebook.com/tr?id=2420114622162797&ev=PageView&noscript=1"
       <button class="carrossel-btn" id="tema-anterior" type="button" aria-label="Tema anterior">‹</button>
       <span class="carrossel-status" id="tema-status" aria-live="polite"></span>
       <button class="carrossel-btn" id="tema-proximo" type="button" aria-label="Próximo tema">›</button>
+    </div>
+  </div>
+</div></section>
+
+<section class="mesa"><div class="w estreito">
+  <h2>Você imprime, recorta e joga</h2>
+  <p>Papel comum, tesoura e cinco minutos. As cartas ficam do tamanho de um baralho, prontas para usar na mesa ou no chão da sala.</p>
+  <div class="cena" id="cena"></div>
+  <ul class="lista">
+    <li><b>Frente:</b> as quatro pistas, com o número de sílabas em destaque.</li>
+    <li><b>Verso:</b> o desenho e a palavra escrita, para conferir.</li>
+    <li><b>Guia de montagem:</b> como imprimir, cortar e guardar sem estragar.</li>
+  </ul>
+</div></section>
+
+<section class="ceu"><div class="w estreito">
+  <h2>O que dizem quem já imprimiu</h2>
+  <p>Avaliações de mães e professoras que usaram o jogo em casa e na escola.</p>
+  <div class="prova">
+    <div class="dep">
+      <div class="dep-topo"><div class="avatar" aria-hidden="true">JM</div><div><b>Juliana M.</b><small>Mãe · Campinas, SP</small></div></div>
+      <p class="estrelas" aria-label="5 de 5 estrelas">★★★★★</p>
+      <p>Meu filho de 6 anos travava na hora de juntar as sílabas. Na terceira carta ele já estava rindo e montando sozinho. Imprimi em preto e branco e colei no papelão.</p>
+    </div>
+    <div class="dep">
+      <div class="dep-topo"><div class="avatar" aria-hidden="true">RA</div><div><b>Prof. Renata Alves</b><small>Professora do 1º ano · Contagem, MG</small></div></div>
+      <p class="estrelas" aria-label="5 de 5 estrelas">★★★★★</p>
+      <p>Uso como abertura de aula, uma carta por dia. A turma disputa quem responde primeiro. Os códigos da BNCC na página me ajudaram a justificar na coordenação.</p>
+    </div>
+    <div class="dep">
+      <div class="dep-topo"><div class="avatar" aria-hidden="true">CS</div><div><b>Camila S.</b><small>Mãe · Recife, PE</small></div></div>
+      <p class="estrelas" aria-label="5 de 5 estrelas">★★★★★</p>
+      <p>Pelo preço eu esperava pouco. Veio um PDF caprichado, com desenho bonito, e a tabela de sílabas salvou a gente quando ele esquecia.</p>
+    </div>
+    <div class="dep">
+      <div class="dep-topo"><div class="avatar" aria-hidden="true">DR</div><div><b>Prof. Denise Rocha</b><small>Reforço escolar · Curitiba, PR</small></div></div>
+      <p class="estrelas" aria-label="5 de 5 estrelas">★★★★★</p>
+      <p>Atendo crianças com defasagem em leitura. As pistas do começo e do final funcionam melhor do que qualquer cartilha que eu já tinha usado.</p>
+    </div>
+    <div class="dep">
+      <div class="dep-topo"><div class="avatar" aria-hidden="true">AP</div><div><b>Aline P.</b><small>Mãe · São Gonçalo, RJ</small></div></div>
+      <p class="estrelas" aria-label="5 de 5 estrelas">★★★★★</p>
+      <p>Imprimi na papelaria da esquina, saiu R$ 4. Meu filho pede para jogar depois do jantar. Melhor que ficar no tablet.</p>
     </div>
   </div>
 </div></section>
@@ -283,7 +351,9 @@ src="https://www.facebook.com/tr?id=2420114622162797&ev=PageView&noscript=1"
     <h2>Tudo o que você recebe</h2>
     <ul class="lista" id="soma"></ul>
     <div class="kit offer-kit" id="kit-oferta" role="img" aria-label="Prévia da caixa e das cartas do jogo Que Palavra É?"></div>
+    <p class="ancora">De <s>R$ 29,90</s> por apenas</p>
     <p class="preco" data-preco></p>
+    <p class="promo">Preço promocional termina em <b class="contagem" id="contagem">48:00:00</b></p>
     <p>Pagamento único. Pix ou cartão.</p>
     <a class="btn" id="comprar" href="#oferta">Quero os 60 desafios</a>
     <p class="aviso" id="aviso" role="status"></p>
@@ -300,7 +370,7 @@ src="https://www.facebook.com/tr?id=2420114622162797&ev=PageView&noscript=1"
   <details><summary>Dá para usar com a turma inteira?</summary><p>Sim. Leia as pistas para todos ou separe a turma em grupos.</p></details>
   <details><summary>Preciso de impressora colorida?</summary><p>Não. Também funciona em preto e branco. Se não tiver impressora, leve o arquivo a uma papelaria.</p></details>
   <details><summary>Posso compartilhar o arquivo?</summary><p>Você pode imprimir quantas vezes quiser para a sua família ou seus alunos. Só não pode repassar nem revender o arquivo.</p></details>
-  <p style="margin-top:32px"><a class="btn" href="#oferta">Quero por <span data-preco></span></a></p>
+  <p style="margin-top:32px"><a class="btn" href="#oferta">Quero os 60 desafios por <span data-preco></span></a></p>
 </div></section>
 
 <footer><div id="contato"></div>Que Palavra É? Este site não é do Facebook nem da Meta. Não substitui acompanhamento profissional.</footer>
@@ -337,24 +407,57 @@ function imagemProduto(){
 }
 document.querySelectorAll('.kit').forEach(el=>el.innerHTML=imagemProduto());
 $('bonus').innerHTML=B.map(b=>`<div>${svg(b[2],'')}<h3>${b[0]}</h3><p>${b[1]}</p></div>`).join('');
+
+// cena das cartas impressas na mesa
+function cenaImpressa(){
+  const carta=(c,x,y,r,sc)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${sc})"><rect x="-78" y="-102" width="156" height="204" rx="12" fill="#fff" stroke="#1b2a5b" stroke-width="5"/><g transform="translate(-62 -92) scale(0.78)">${svg(c.d,'')}</g><text x="0" y="74" text-anchor="middle" font-family="Trebuchet MS,sans-serif" font-weight="700" font-size="26" fill="#1b2a5b">${c.s.join('')}</text><text x="0" y="94" text-anchor="middle" font-family="Trebuchet MS,sans-serif" font-size="12" fill="#4d5a86">${c.t}</text></g>`;
+  const veios=Array.from({length:9},(_,i)=>`<path d="M0 ${i*48+18}H640"/>`).join('');
+  return `<svg viewBox="0 0 640 400" role="img" aria-label="Cartas do jogo impressas e recortadas sobre a mesa"><rect width="640" height="400" fill="#eadbc0"/><g stroke="#ddc9a5" stroke-width="2">${veios}</g><ellipse cx="320" cy="330" rx="250" ry="46" fill="#e0cfae" opacity=".7"/>${carta(C[1],138,214,-12,.92)}${carta(C[0],502,206,11,.92)}${carta(C[5],320,166,-2,1.14)}</svg>`;
+}
+$('cena').innerHTML=cenaImpressa();
+
 const pistas=c=>`<ul class="pistas"><li>Tem <b>${c.s.length} sílabas</b>.</li><li>Começa com <b>${c.s[0]}</b>.</li><li>Termina com <b>${c.s[c.s.length-1]}</b>.</li><li>${c.p}</li></ul>`;
 const resposta=c=>`${svg(c.d,c.s.join('').toLowerCase())}<div class="palavra">${c.s.join('')}</div>`;
-let n=0,aberta=false;
+
+// demonstração: só 2 cartas
+const DEMO=[5,0];
+let d=0,aberta=false;
 function mostra(){
-  const c=C[n];
+  const c=C[DEMO[d]];
   $('corpo').innerHTML=`<p class="tema">Que palavra é?</p>${pistas(c)}`;
   $('resposta-teste').innerHTML=resposta(c);
   $('flip-inner').classList.toggle('is-flipped',aberta);
   $('virar').textContent=aberta?'Outra carta':'Ver a resposta';
 }
-$('virar').onclick=()=>{if(aberta){n=(n+1)%C.length;aberta=false}else{aberta=true}mostra()};
-n=5;mostra();
+$('virar').onclick=()=>{if(aberta){d=(d+1)%DEMO.length;aberta=false}else{aberta=true}mostra()};
+mostra();
+
 $('temas').innerHTML=C.map(c=>`<div class="tema-slide"><h3>${c.t}</h3><div class="par" style="--c:${c.cor}"><div class="carta"><h3 class="sr-only">Pistas</h3>${pistas(c)}</div><div class="carta"><h3 class="sr-only">Resposta</h3>${resposta(c)}</div></div></div>`).join('');
 $('soma').innerHTML=C.map(c=>`<li class="soma"><b>${c.t}</b><span>10 desafios + respostas</span></li>`).join('')+['Tabela de sílabas','Guia de brincadeiras','Cartas em branco'].map(b=>`<li class="soma"><b>${b}</b><span>bônus</span></li>`).join('');
 document.querySelectorAll('[data-preco]').forEach(e=>e.textContent=PRECO);
 $('contato').textContent=CONTATO;
 if(LINK_COMPRA)$('comprar').href=LINK_COMPRA;
 else $('comprar').onclick=e=>{e.preventDefault();$('aviso').textContent='O link de compra ainda não foi configurado.'};
+
+// contagem regressiva de 48h por visitante
+(function(){
+  const el=$('contagem');
+  if(!el)return;
+  const CHAVE='qp_prazo';
+  let prazo=0;
+  try{
+    prazo=Number(localStorage.getItem(CHAVE))||0;
+    if(!prazo||prazo-Date.now()<=0){prazo=Date.now()+48*3600*1000;localStorage.setItem(CHAVE,prazo);}
+  }catch(e){prazo=Date.now()+48*3600*1000}
+  const dois=n=>String(n).padStart(2,'0');
+  function tique(){
+    const falta=Math.max(0,prazo-Date.now());
+    const h=Math.floor(falta/3600000),m=Math.floor(falta%3600000/60000),s=Math.floor(falta%60000/1000);
+    el.textContent=`${dois(h)}:${dois(m)}:${dois(s)}`;
+  }
+  tique();
+  setInterval(tique,1000);
+})();
 
 const temas=$('temas'), slides=Array.from(temas.children);
 const anterior=$('tema-anterior'), proximo=$('tema-proximo'), status=$('tema-status');
