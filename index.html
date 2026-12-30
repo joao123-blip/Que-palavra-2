@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Que Palavra É?</title>
+<meta name="claude:search" content="Página de vendas do Que Palavra É?, jogo de sílabas para imprimir. A pessoa vê cartas de exemplo, testa um desafio de 4 pistas e lê a oferta. Visual amarelo e azul com desenhos. Landing page de material de alfabetização.">
+<meta name="description" content="Um jogo de sílabas para imprimir: 60 desafios, 6 temas e 3 bônus para brincar em casa ou na sala de aula.">
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2420114622162797');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
+<style>
+:root{color-scheme:light;--tinta:#1b2a5b;--sol:#ffd23f;--rosa:#d92f5c;--ceu:#e6f1ff;--branco:#fff;--cinza:#4d5a86}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:500 18px/1.55 "Segoe UI",Arial,sans-serif;color:var(--tinta);background:var(--branco)}
+h1,h2,h3,.palavra,.op,.btn,.preco{font-family:"Arial Rounded MT Bold","Trebuchet MS","Segoe UI",sans-serif}
+h1{font-size:clamp(34px,8.4vw,58px);line-height:1.06;margin:0 0 12px;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(28px,6vw,40px);line-height:1.12;margin:0 0 12px;font-weight:700;text-wrap:balance}
+h3{font-size:21px;margin:0 0 4px;font-weight:600}
+p{margin:0 0 14px}
+section{padding:56px 20px}
+.w{max-width:1040px;margin:0 auto}
+.estreito{max-width:680px}
+.hero{background:var(--sol);padding-top:36px}
+.hero .w{display:grid;gap:32px}
+.marca{font:700 22px "Arial Rounded MT Bold","Trebuchet MS","Segoe UI",sans-serif;margin:0 0 22px}
+.marca i{display:inline-block;font-style:normal;transform:translateY(-5px) rotate(8deg);color:var(--rosa)}
+.btn{display:flex;align-items:center;justify-content:center;min-height:54px;width:100%;max-width:440px;text-align:center;background:var(--rosa);color:#fff;text-decoration:none;font-weight:700;font-size:20px;padding:14px 20px;border:0;border-radius:16px;cursor:pointer;box-shadow:0 5px 0 #9f1e42;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn:hover{background:#b9224b}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #9f1e42}
+.btn span{margin-left:.3em}
+.btn:focus-visible,.op:focus-visible,summary:focus-visible,.carrossel-btn:focus-visible{outline:4px solid var(--tinta);outline-offset:3px}
+.mini{font-size:16px;margin-top:12px}
+.carta{background:linear-gradient(145deg,#fff 0%,#f8faff 100%);border:4px solid var(--tinta);border-radius:24px;padding:20px;text-align:center;box-shadow:0 8px 0 rgba(27,42,91,.12),0 16px 30px rgba(27,42,91,.12)}
+.jogo{max-width:420px;width:100%;margin:0 auto}
+.jogo svg{height:170px;width:100%}
+.palavra{font-size:42px;font-weight:700;display:flex;justify-content:center;align-items:center;gap:6px;margin:8px 0 14px}
+.vaga{display:inline-block;min-width:78px;height:56px;line-height:52px;border:3px dashed var(--rosa);border-radius:12px;color:var(--rosa)}
+.vaga.ok{border-style:solid;background:var(--rosa);color:#fff}
+.ops{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.op{font-size:25px;font-weight:600;color:var(--tinta);background:var(--ceu);border:3px solid var(--tinta);border-radius:14px;min-height:58px;cursor:pointer}
+.op:hover{background:#cfe3ff}
+.op.nao{opacity:.38}
+.fala{min-height:28px;margin:14px 0 0;font-weight:800;font-size:17px}
+.ceu{background:var(--ceu)}
+.grade{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:26px}
+.grade .carta{padding:12px 6px;border-width:3px;border-radius:20px}
+.grade svg{height:92px;width:100%}
+.grade .palavra{font-size:23px;gap:3px;margin:4px 0}
+.grade .vaga{min-width:40px;height:34px;line-height:30px;border-width:2px;border-radius:8px}
+.passos{list-style:none;counter-reset:p;padding:0;margin:26px 0 0;display:grid;gap:22px}
+.passos li{counter-increment:p;padding-left:62px;position:relative}
+.passos li:before{content:counter(p);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--sol);font:700 23px/44px "Arial Rounded MT Bold","Trebuchet MS","Segoe UI",sans-serif;text-align:center}
+.passos p{margin:0;color:var(--cinza)}
+.lista{padding:0;margin:22px 0;list-style:none}
+.lista li{padding:13px 0;border-bottom:2px solid #d6e2f5}
+.lista b{font-weight:800}
+.oferta{background:var(--tinta);color:#fff}
+.caixa{background:#fff;color:var(--tinta);border-radius:26px;padding:28px 22px;max-width:520px;margin:0 auto}
+.preco{font-size:clamp(56px,12vw,76px);font-weight:700;line-height:1;margin:8px 0 6px;color:var(--rosa)}
+.aviso{font-weight:800;color:var(--rosa);margin:12px 0 0}
+.aviso:empty{display:none}
+details{border-bottom:2px solid #d6e2f5;padding:16px 0}
+summary{font-weight:800;cursor:pointer;font-size:19px}
+details p{margin:10px 0 0;color:var(--cinza)}
+footer{padding:28px 20px 40px;text-align:center;font-size:16px;color:var(--cinza)}
+@media(min-width:820px){
+ section{padding:80px 28px}
+ .hero .w{grid-template-columns:1.1fr .9fr;align-items:center}
+ .grade{grid-template-columns:repeat(3,1fr);gap:20px}
+ .grade svg{height:130px}.grade .palavra{font-size:32px}
+ .passos{grid-template-columns:repeat(3,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.faixa{background:var(--tinta);color:#fff;text-align:center;font-weight:800;font-size:16px;padding:10px}
+.tema{font:600 16px "Arial Rounded MT Bold","Trebuchet MS","Segoe UI",sans-serif;color:var(--rosa);margin:0 0 8px}
+.pistas{list-style:none;margin:0;padding:0;text-align:left}
+.pistas li{padding:9px 0;border-bottom:2px solid #d6e2f5;font-size:18px}
+.pistas li:last-child{border:0}
+.jogo .corpo{min-height:236px;display:flex;flex-direction:column;justify-content:center}
+.jogo .corpo svg{height:160px}
+.jogo .palavra{margin:8px 0 0}
+.jogo .op{width:100%;font-size:21px;margin-top:12px}
+.hero ul.pontos{margin:16px 0 0;padding-left:20px;font-weight:700}
+.temas{display:grid;gap:18px;margin-top:26px}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.par .carta{padding:14px 12px;border-width:3px;border-radius:20px;display:flex;flex-direction:column;justify-content:center}
+.par .pistas li{font-size:16px;line-height:1.35;padding:6px 0}
+.par svg{height:100px;width:100%}
+.par .palavra{font-size:25px;margin:6px 0 0}
+.soma{display:flex;justify-content:space-between;gap:16px}
+@media(min-width:820px){.temas{grid-template-columns:1fr 1fr;gap:34px 30px}}
+html{scroll-padding-top:16px}
+body{overflow-x:clip;padding-bottom:84px}
+.hero h1{max-width:14em}
+.kit{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.35fr);gap:14px;align-items:stretch;width:100%;max-width:480px;margin:0 auto}
+.kit>*,.par>*{min-width:0}
+.cx{background:linear-gradient(145deg,#f24b72,#c82150);color:#fff;border:4px solid var(--tinta);border-radius:18px;box-shadow:8px 9px 0 var(--tinta),0 22px 34px rgba(27,42,91,.22);display:flex;flex-direction:column;justify-content:space-between;text-align:center;padding:18px 8px 0;overflow:hidden;transform:rotate(-2deg);position:relative}
+.cx:before{content:"";position:absolute;inset:8px;border:1px solid rgba(255,255,255,.35);border-radius:10px;pointer-events:none}
+.cx b{font:700 clamp(25px,6.6vw,38px)/1 "Arial Rounded MT Bold","Trebuchet MS","Segoe UI",sans-serif}
+.cx svg{width:112%;margin:10px -6%}
+.cx span{background:var(--tinta);margin:0 -8px;padding:10px 4px;font:600 17px "Arial Rounded MT Bold","Trebuchet MS","Segoe UI",sans-serif}
+.decks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px 12px;padding-left:8px;min-width:0}
+.deck{min-width:0;background:linear-gradient(145deg,#fff,var(--c));border:3px solid var(--tinta);border-radius:13px;box-shadow:3px 4px 0 var(--tinta),0 8px 12px rgba(27,42,91,.13);text-align:center;padding:7px 5px;font:600 16px "Arial Rounded MT Bold","Trebuchet MS","Segoe UI",sans-serif;transform:rotate(1deg)}
+.deck:nth-child(even){transform:rotate(-2deg)}
+.deck svg{display:block;width:100%;height:64px;background:linear-gradient(#fff,#f8faff);border:1px solid #d6e2f5;border-radius:8px;padding:5px;margin-bottom:4px}
+.teste{background:var(--rosa);color:#fff}
+.teste .w{display:grid;gap:26px}
+.teste .carta{color:var(--tinta);border-color:var(--tinta)}
+.par .carta{border-top:15px solid var(--c)}
+.temas h3{margin-bottom:8px}
+.bonus{display:grid;gap:18px;margin-top:26px}
+.bonus div{background:var(--sol);border:2px solid rgba(27,42,91,.12);border-radius:22px;padding:20px;box-shadow:0 8px 0 rgba(27,42,91,.1)}
+.bonus svg{display:block;height:120px;margin:0 auto 14px}
+.bonus p{margin:0}
+.fixa{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:3px solid var(--tinta);padding:10px 16px;z-index:5}
+.fixa .btn{margin:0 auto;padding:13px;font-size:19px}
+.fixa.is-hidden{transform:translateY(120%);visibility:hidden}
+.hero .w{grid-template-columns:1fr;gap:12px}
+.hero-copy{display:contents}
+.hero-copy .marca,.hero-copy h1,.hero-copy p{grid-column:1}
+.hero-copy .marca{grid-row:1;margin-bottom:0}
+.hero-copy h1{grid-row:2}
+.hero-copy p{grid-row:3;font-size:18px;margin:0}
+.hero .kit{grid-row:4}
+.hero-actions{grid-row:5}
+.hero ul.pontos{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:16px;margin:12px 0 0}
+.hero ul.pontos li{margin-left:18px}
+.hero .btn{max-width:none}
+.kit{max-width:420px;gap:12px}
+.cx{min-height:206px}
+.kit .decks{padding-left:4px;gap:8px}
+.teste .carta{perspective:1000px;padding:12px}
+.flip-inner{position:relative;min-height:270px;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.flip-inner.is-flipped{transform:rotateY(180deg)}
+.flip-face{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;padding:12px}
+.flip-back{transform:rotateY(180deg)}
+.jogo .corpo{min-height:0}
+.jogo .op{min-height:54px}
+.carrossel-wrap{position:relative;margin-top:24px;max-width:100%;overflow-x:clip}
+.temas{display:flex;gap:0;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--tinta) transparent;margin:0;padding:4px 2px 16px}
+.temas>div{flex:0 0 100%;min-width:0;scroll-snap-align:start}
+.par{grid-template-columns:1fr 1fr;gap:8px}
+.par .carta{padding:10px 8px;border-top-width:10px}
+.par .pistas li{font-size:16px;line-height:1.3}
+.par svg{height:80px}
+.par .palavra{font-size:23px}
+.carrossel-controles{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:12px}
+.carrossel-btn{min-width:48px;min-height:48px;border:2px solid var(--tinta);border-radius:50%;background:#fff;color:var(--tinta);font-size:24px;font-weight:800;cursor:pointer}
+.carrossel-btn:disabled{opacity:.42;cursor:not-allowed}
+.carrossel-status{font-size:16px;font-weight:800;min-width:100px;text-align:center}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.oferta .caixa{box-shadow:0 12px 0 rgba(0,0,0,.15),0 22px 50px rgba(0,0,0,.2);padding:24px 20px}
+.oferta .kit{margin:22px auto 10px;transform:scale(.88);transform-origin:center}
+.garantia{display:inline-flex;align-items:center;gap:8px;background:#fff1b8;border:2px solid #e8ba27;border-radius:999px;padding:8px 14px;font-weight:800;font-size:16px;margin:12px 0}
+.oferta .btn{font-size:22px;min-height:60px}
+.garantia-texto{font-size:16px;line-height:1.45;margin:4px 0 12px}
+.fixa{transition:transform .25s ease,visibility .25s ease}
+@media(max-width:380px){
+ section{padding-left:16px;padding-right:16px}
+ .hero{padding-top:24px}
+ .hero .w{gap:10px}
+ .marca{font-size:20px}
+ .kit{gap:7px}
+ .decks{gap:7px}
+ .deck{font-size:16px}
+ .cx{min-height:192px;padding-top:14px}
+ .hero .deck{transform:none}
+}
+@media(min-width:820px){
+ body{padding-bottom:0}.fixa{display:none}
+ .teste .w{grid-template-columns:1fr 1fr;align-items:center}
+ .bonus{grid-template-columns:repeat(3,1fr)}
+ .deck svg{height:82px}
+ .hero .w{grid-template-columns:1.1fr .9fr;grid-template-rows:auto auto;align-items:center;gap:10px 38px}
+ .hero-copy{display:block;grid-column:1;grid-row:1}
+ .hero-copy .marca,.hero-copy h1,.hero-copy p{grid-column:auto;grid-row:auto}
+ .hero-copy h1{max-width:14em}
+ .hero .kit{grid-column:2;grid-row:1 / span 2}
+ .hero-actions{grid-column:1;grid-row:2}
+ .hero-actions .btn{max-width:440px}
+ .carrossel-wrap{margin-top:26px}
+ .temas{display:grid;grid-template-columns:1fr 1fr;gap:34px 30px;overflow:visible;padding:0}
+ .temas>div{min-width:0}
+ .carrossel-controles{display:none}
+ .oferta .caixa{padding:34px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2420114622162797&ev=PageView&noscript=1"
+/></noscript>
+<div class="faixa">60 desafios + 3 bônus</div>
+
+<section class="hero"><div class="w">
+  <div class="hero-copy">
+    <p class="marca">Que Palavra É?</p>
+    <h1>Já sabe as letras, mas empaca na hora de juntar as sílabas?</h1>
+    <p>Um jogo de cartas para imprimir. Quatro pistas ajudam a criança a montar a palavra: sílabas, começo, final e uma dica.</p>
+  </div>
+  <div class="kit" id="kit-topo" role="img" aria-label="Caixa do jogo Que Palavra É? e cartas dos seis temas"></div>
+  <div class="hero-actions">
+    <a class="btn" href="#oferta">Quero o jogo por <span data-preco></span></a>
+    <ul class="pontos"><li>60 desafios · 6 temas</li><li>3 bônus para imprimir</li><li>Para casa ou sala de aula</li></ul>
+  </div>
+</div></section>
+
+<section class="teste"><div class="w">
+  <div>
+    <h2>Faça o teste: qual é a palavra?</h2>
+    <p>Leia as pistas. Toque no botão para virar a carta e conferir a resposta.</p>
+  </div>
+  <div class="carta jogo">
+    <div class="flip-inner" id="flip-inner" aria-live="polite">
+      <div class="flip-face flip-front"><div class="corpo" id="corpo"></div></div>
+      <div class="flip-face flip-back"><div class="corpo" id="resposta-teste"></div></div>
+    </div>
+    <button class="op" id="virar" type="button"></button>
+  </div>
+</div></section>
+
+<section class="ceu" id="cartas"><div class="w">
+  <h2>6 temas, com 10 desafios em cada</h2>
+  <p>Todo desafio tem a carta das pistas e a carta da resposta, com desenho. Veja uma de cada tema.</p>
+  <div class="carrossel-wrap">
+    <div class="temas" id="temas" aria-label="Cartas de exemplo por tema"></div>
+    <div class="carrossel-controles" aria-label="Controles das cartas por tema">
+      <button class="carrossel-btn" id="tema-anterior" type="button" aria-label="Tema anterior">‹</button>
+      <span class="carrossel-status" id="tema-status" aria-live="polite"></span>
+      <button class="carrossel-btn" id="tema-proximo" type="button" aria-label="Próximo tema">›</button>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>Como se joga</h2>
+  <ol class="passos">
+    <li><h3>Leia as pistas</h3><p>Você lê em voz alta, ou a criança lê sozinha.</p></li>
+    <li><h3>Dê um palpite</h3><p>Ela junta as sílabas e diz qual é a palavra.</p></li>
+    <li><h3>Mostre a resposta</h3><p>O desenho e a palavra escrita confirmam se ela acertou.</p></li>
+  </ol>
+</div></section>
+
+<section class="ceu"><div class="w estreito">
+  <h2>Para quem é</h2>
+  <ul class="lista">
+    <li><b>Mães e pais:</b> uma brincadeira curta, sem tela, para fazer junto.</li>
+    <li><b>Professoras:</b> uma carta por dia para abrir a aula, com a turma toda ou em grupos.</li>
+    <li><b>Reforço:</b> treino de sílabas no ritmo de cada criança.</li>
+  </ul>
+  <h3>O que trabalha da BNCC</h3>
+  <ul class="lista">
+    <li><b>EF01LP06:</b> separar palavras em sílabas, na pista do número de sílabas.</li>
+    <li><b>EF01LP08:</b> ligar o som à escrita, nas sílabas escritas na carta.</li>
+    <li><b>EF01LP09:</b> comparar sons das sílabas, nas pistas do começo e do final.</li>
+  </ul>
+</div></section>
+
+<section><div class="w">
+  <h2>E mais 3 bônus</h2>
+  <div class="bonus" id="bonus"></div>
+</div></section>
+
+<section class="oferta" id="oferta"><div class="w">
+  <div class="caixa">
+    <h2>Tudo o que você recebe</h2>
+    <ul class="lista" id="soma"></ul>
+    <div class="kit offer-kit" id="kit-oferta" role="img" aria-label="Prévia da caixa e das cartas do jogo Que Palavra É?"></div>
+    <p class="preco" data-preco></p>
+    <p>Pagamento único. Pix ou cartão.</p>
+    <a class="btn" id="comprar" href="#oferta">Quero os 60 desafios</a>
+    <p class="aviso" id="aviso" role="status"></p>
+    <p class="garantia">✓ Garantia de 7 dias</p>
+    <p class="garantia-texto">Se não gostar, você pode pedir o reembolso em até 7 dias.</p>
+    <p class="mini">Arquivo PDF enviado por e-mail. Nada chega pelo correio.</p>
+  </div>
+</div></section>
+
+<section><div class="w estreito">
+  <h2>Dúvidas</h2>
+  <details><summary>Para que idade serve?</summary><p>Para crianças que já conhecem as letras e estão começando a juntar as sílabas. Costuma ser por volta dos 5 aos 8 anos, mas varia.</p></details>
+  <details><summary>Funciona com uma criança só?</summary><p>Sim. Você lê as pistas e ela dá o palpite.</p></details>
+  <details><summary>Dá para usar com a turma inteira?</summary><p>Sim. Leia as pistas para todos ou separe a turma em grupos.</p></details>
+  <details><summary>Preciso de impressora colorida?</summary><p>Não. Também funciona em preto e branco. Se não tiver impressora, leve o arquivo a uma papelaria.</p></details>
+  <details><summary>Posso compartilhar o arquivo?</summary><p>Você pode imprimir quantas vezes quiser para a sua família ou seus alunos. Só não pode repassar nem revender o arquivo.</p></details>
+  <p style="margin-top:32px"><a class="btn" href="#oferta">Quero por <span data-preco></span></a></p>
+</div></section>
+
+<footer><div id="contato"></div>Que Palavra É? Este site não é do Facebook nem da Meta. Não substitui acompanhamento profissional.</footer>
+
+<div class="fixa"><a class="btn" href="#oferta">Quero por <span data-preco></span></a></div>
+
+<script>
+// ===== SÓ MEXER AQUI =====
+const PRECO = "R$ 8,90";
+const LINK_COMPRA = "https://pay.kiwify.com.br/nD6VU3R";
+const CONTATO = "";       // nome do vendedor, CPF ou CNPJ e e-mail
+// =========================
+const T='stroke="#1b2a5b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"';
+const svg=(d,n)=>`<svg viewBox="0 0 160 130" ${n?`role="img" aria-label="${n}"`:'aria-hidden="true" focusable="false"'}><rect x="4" y="4" width="152" height="122" rx="16" fill="#fffaf0"/><path d="M22 20l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM138 96l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#ffd23f"/>${d}</svg>`;
+const C=[
+ {t:"Bichos",s:["PEI","XE"],p:"Vive na água e tem escamas.",d:`<path d="M112 65l34-28v56z" fill="#ff9f45" ${T}/><ellipse cx="70" cy="65" rx="52" ry="35" fill="#ffb86b" ${T}/><circle cx="42" cy="56" r="5" fill="#1b2a5b"/><path d="M62 38c12 16 12 38 0 54M84 65c8-8 16-8 20 0-4 8-12 8-20 0" fill="none" ${T}/>`},
+ {t:"Comida",s:["SOR","VE","TE"],p:"É gelado e derrete no calor.",d:`<path d="M54 66h52l-26 56z" fill="#f2b56b" ${T}/><path d="M66 68l22 32M94 68L72 100" fill="none" ${T}/><circle cx="62" cy="50" r="20" fill="#ff9cb5" ${T}/><circle cx="98" cy="50" r="20" fill="#9fdcc0" ${T}/><circle cx="80" cy="30" r="20" fill="#fff3c4" ${T}/>`},
+ {t:"Casa",s:["CHA","VE"],p:"Serve para abrir a porta.",d:`<path d="M66 57h80v16h-8v18h-14V73h-10v12h-14V73H66z" fill="#ffd23f" ${T}/><circle cx="44" cy="65" r="30" fill="#ffd23f" ${T}/><circle cx="38" cy="65" r="11" fill="#fff" ${T}/>`},
+ {t:"Escola",s:["LÁ","PIS"],p:"Escreve, e a ponta gasta.",d:`<g transform="rotate(-28 80 65)"><rect x="12" y="50" width="18" height="30" rx="5" fill="#ff9cb5" ${T}/><rect x="30" y="50" width="82" height="30" fill="#ffd23f" ${T}/><path d="M30 65h82" ${T}/><path d="M112 50l36 15-36 15z" fill="#fff3c4" ${T}/><path d="M135 59.5l13 5.5-13 5.5z" fill="#1b2a5b"/></g>`},
+ {t:"Natureza",s:["NU","VEM"],p:"Fica no céu e pode trazer chuva.",d:`<path d="M44 88a24 24 0 01-2-48 32 32 0 0160-8 28 28 0 0118 56z" fill="#cfe3ff" ${T}/><path d="M54 102l-6 14M82 102l-6 14M110 102l-6 14" stroke="#4a8fe0" stroke-width="6" stroke-linecap="round"/>`},
+ {t:"Brincadeiras",s:["BO","LA"],p:"É redonda e serve para jogar.",d:`<circle cx="80" cy="65" r="50" fill="#e6f1ff" ${T}/><path d="M80 15c-26 28-26 72 0 100M80 15c26 28 26 72 0 100" fill="#ffd23f" ${T}/><path d="M31 56c30 14 68 14 98 0" fill="none" ${T}/>`}
+];
+const CORES=["#ff9f45","#ff9cb5","#b9a2f2","#6fcbea","#86d694","#ff8468"];
+C.forEach((c,i)=>c.cor=CORES[i]);
+const B=[
+ ["Tabela de sílabas","Para consultar quando a criança não lembrar de uma.",`<rect x="22" y="12" width="116" height="106" rx="8" fill="#fff" ${T}/><path d="M22 47h116M22 82h116M61 12v106M100 12v106" ${T}/><g font-family="Trebuchet MS,sans-serif" font-weight="700" font-size="20" text-anchor="middle" fill="#1b2a5b"><text x="42" y="37">BA</text><text x="81" y="37">BE</text><text x="119" y="37">BI</text><text x="42" y="72">CA</text><text x="81" y="72">CO</text><text x="119" y="72">CU</text><text x="42" y="107">LA</text><text x="81" y="107">LE</text><text x="119" y="107">LI</text></g>`],
+ ["Guia de brincadeiras","Jeitos de jogar sozinho, em dupla e em grupo.",`<path d="M80 26c-16-12-38-12-58-6v86c20-6 42-6 58 6 16-12 38-12 58-6V20c-20-6-42-6-58 6z" fill="#fff" ${T}/><path d="M80 26v86" ${T}/><circle cx="50" cy="50" r="10" fill="#ff9cb5" ${T}/><path d="M34 84c2-20 30-20 32 0M96 46h28M96 62h28M96 78h18" fill="none" ${T}/>`],
+ ["Cartas em branco","Para a criança criar as próprias pistas.",`<rect x="30" y="24" width="62" height="88" rx="9" fill="#6fcbea" transform="rotate(-10 61 68)" ${T}/><rect x="62" y="18" width="66" height="94" rx="9" fill="#fff" transform="rotate(7 95 65)" ${T}/><path d="M80 45l34 4M78 63l34 4M76 81l20 2" stroke-dasharray="1 9" ${T}/>`]
+];
+const $=i=>document.getElementById(i);
+function imagemProduto(){
+  const nomeTema=c=>c.t==='Brincadeiras'?'Brinca<wbr>deiras':c.t==='Natureza'?'Natu<wbr>reza':c.t;
+  return `<div class="cx"><b>Que Palavra É?</b>${svg(C[1].d,'Sorvete')}<span>60 desafios</span></div><div class="decks">${C.map(c=>`<div class="deck" style="--c:${c.cor}">${svg(c.d,'')}<span class="deck-label">${nomeTema(c)}</span></div>`).join('')}</div>`;
+}
+document.querySelectorAll('.kit').forEach(el=>el.innerHTML=imagemProduto());
+$('bonus').innerHTML=B.map(b=>`<div>${svg(b[2],'')}<h3>${b[0]}</h3><p>${b[1]}</p></div>`).join('');
+const pistas=c=>`<ul class="pistas"><li>Tem <b>${c.s.length} sílabas</b>.</li><li>Começa com <b>${c.s[0]}</b>.</li><li>Termina com <b>${c.s[c.s.length-1]}</b>.</li><li>${c.p}</li></ul>`;
+const resposta=c=>`${svg(c.d,c.s.join('').toLowerCase())}<div class="palavra">${c.s.join('')}</div>`;
+let n=0,aberta=false;
+function mostra(){
+  const c=C[n];
+  $('corpo').innerHTML=`<p class="tema">Que palavra é?</p>${pistas(c)}`;
+  $('resposta-teste').innerHTML=resposta(c);
+  $('flip-inner').classList.toggle('is-flipped',aberta);
+  $('virar').textContent=aberta?'Outra carta':'Ver a resposta';
+}
+$('virar').onclick=()=>{if(aberta){n=(n+1)%C.length;aberta=false}else{aberta=true}mostra()};
+n=5;mostra();
+$('temas').innerHTML=C.map(c=>`<div class="tema-slide"><h3>${c.t}</h3><div class="par" style="--c:${c.cor}"><div class="carta"><h3 class="sr-only">Pistas</h3>${pistas(c)}</div><div class="carta"><h3 class="sr-only">Resposta</h3>${resposta(c)}</div></div></div>`).join('');
+$('soma').innerHTML=C.map(c=>`<li class="soma"><b>${c.t}</b><span>10 desafios + respostas</span></li>`).join('')+['Tabela de sílabas','Guia de brincadeiras','Cartas em branco'].map(b=>`<li class="soma"><b>${b}</b><span>bônus</span></li>`).join('');
+document.querySelectorAll('[data-preco]').forEach(e=>e.textContent=PRECO);
+$('contato').textContent=CONTATO;
+if(LINK_COMPRA)$('comprar').href=LINK_COMPRA;
+else $('comprar').onclick=e=>{e.preventDefault();$('aviso').textContent='O link de compra ainda não foi configurado.'};
+
+const temas=$('temas'), slides=Array.from(temas.children);
+const anterior=$('tema-anterior'), proximo=$('tema-proximo'), status=$('tema-status');
+function atualizaCarrossel(){
+  const indice=Math.max(0,Math.min(slides.length-1,Math.round(temas.scrollLeft/Math.max(1,temas.clientWidth))));
+  status.textContent=`${indice+1} de ${slides.length}`;
+  anterior.disabled=indice===0;
+  proximo.disabled=indice===slides.length-1;
+}
+function vaiParaTema(indice){
+  const limitado=Math.max(0,Math.min(slides.length-1,indice));
+  temas.scrollTo({left:slides[limitado].offsetLeft-temas.offsetLeft,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  atualizaCarrossel();
+}
+anterior.onclick=()=>vaiParaTema(Math.round(temas.scrollLeft/Math.max(1,temas.clientWidth))-1);
+proximo.onclick=()=>vaiParaTema(Math.round(temas.scrollLeft/Math.max(1,temas.clientWidth))+1);
+temas.addEventListener('scroll',atualizaCarrossel,{passive:true});
+window.addEventListener('resize',atualizaCarrossel);
+atualizaCarrossel();
+
+const fixa=document.querySelector('.fixa');
+if('IntersectionObserver' in window){
+  const observador=new IntersectionObserver(([entrada])=>fixa.classList.toggle('is-hidden',entrada.isIntersecting),{threshold:0.12});
+  observador.observe($('oferta'));
+}
+</script>
+</body>
+</html>
